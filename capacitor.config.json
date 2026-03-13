@@ -1,0 +1,13 @@
+{
+  "appId": "com.mifinanza.app",
+  "appName": "MiFinanza",
+  "webDir": "www",
+  "android": {
+    "buildOptions": {
+      "keystorePath": null,
+      "keystorePassword": null,
+      "keystoreAlias": null,
+      "keystoreAliasPassword": null
+    }
+  }
+}
